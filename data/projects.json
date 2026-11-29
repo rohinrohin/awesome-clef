@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "categories": [
     {
       "id": "official",
@@ -185,10 +185,10 @@
       "description": "Multi-provider AI SDK with a Cloudflare Clef provider for calibrated decide() calls alongside generate and stream.",
       "category": "sdks",
       "language": "TypeScript",
-      "stars": 167,
+      "stars": 168,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-11-26"
+      "pushed": "2026-11-29"
     },
     {
       "name": "yoagent",
@@ -197,7 +197,7 @@
       "description": "Rust agent loop with a decision module and a Workers integration, including a Clef worker example.",
       "category": "sdks",
       "language": "Rust",
-      "stars": 380,
+      "stars": 381,
       "added": "2026-10-08",
       "created": "2026-02-16",
       "pushed": "2026-11-15"
@@ -212,7 +212,7 @@
       "stars": 298,
       "added": "2026-10-08",
       "created": "2026-04-24",
-      "pushed": "2026-11-27"
+      "pushed": "2026-11-29"
     },
     {
       "name": "clef-server",
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 80411,
+      "stars": 80482,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-11-28"
+      "pushed": "2026-11-29"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 188384,
+      "stars": 188487,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-11-28"
+      "pushed": "2026-11-29"
     },
     {
       "name": "vllm-jev",
@@ -823,7 +823,7 @@
       "description": "Native vLLM serving for Jev-style decision models, with Clef support and export.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 979,
+      "stars": 985,
       "added": "2026-10-08",
       "created": "2026-09-24",
       "pushed": "2026-11-24"
@@ -835,7 +835,7 @@
       "description": "Turn open models into a Jev-style classifier endpoint; includes a Hugging Face server for Clef.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 661,
+      "stars": 662,
       "added": "2026-10-08",
       "created": "2026-09-18",
       "pushed": "2026-11-11"
@@ -847,10 +847,10 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4191,
+      "stars": 4190,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-11-28"
+      "pushed": "2026-11-29"
     },
     {
       "name": "convert",
@@ -859,7 +859,7 @@
       "description": "Scripts to convert models to GGUF, with recipes for Clef and Clef-flash.",
       "category": "selfhost",
       "language": "Shell",
-      "stars": 74,
+      "stars": 75,
       "added": "2026-10-08",
       "created": "2026-07-08",
       "pushed": "2026-11-26"
@@ -871,10 +871,10 @@
       "description": "Models and conversion recipes for Apple's Core AI on iPhone and Mac, including a Clef-flash port.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 467,
+      "stars": 466,
       "added": "2026-10-08",
       "created": "2026-06-10",
-      "pushed": "2026-11-20"
+      "pushed": "2026-11-29"
     },
     {
       "name": "cleffa",
@@ -983,7 +983,7 @@
       "stars": 0,
       "added": "2026-10-08",
       "created": "2026-10-07",
-      "pushed": "2026-11-27"
+      "pushed": "2026-11-29"
     },
     {
       "name": "awesome-decision-models",
@@ -992,7 +992,7 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 736,
+      "stars": 747,
       "added": "2026-10-08",
       "created": "2026-09-17",
       "pushed": "2026-11-27"
@@ -1067,7 +1067,7 @@
       "stars": 52,
       "added": "2026-10-07",
       "created": "2026-09-22",
-      "pushed": "2026-11-27"
+      "pushed": "2026-11-29"
     },
     {
       "name": "Clef Pictionary",
@@ -1209,7 +1209,7 @@
       "description": "Homelab decision engine running Clef-flash (GGUF) on a 6 GB laptop GPU to triage Gmail, filter news, and watch job boards.",
       "category": "apps",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "added": "2026-10-07",
       "created": "2026-10-07",
       "pushed": "2026-11-17"
@@ -1365,10 +1365,10 @@
       "description": "Agent workbench for ongoing work with a pluggable decision subsystem; Cloudflare Clef is its first decision backend.",
       "category": "agents",
       "language": "Rust",
-      "stars": 201,
+      "stars": 205,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-11-28"
+      "pushed": "2026-11-29"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
