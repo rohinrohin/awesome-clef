@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "official",
@@ -188,7 +188,7 @@
       "stars": 170,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-08"
     },
     {
       "name": "yoagent",
@@ -197,7 +197,7 @@
       "description": "Rust agent loop with a decision module and a Workers integration, including a Clef worker example.",
       "category": "sdks",
       "language": "Rust",
-      "stars": 384,
+      "stars": 385,
       "added": "2026-10-08",
       "created": "2026-02-16",
       "pushed": "2026-12-05"
@@ -209,7 +209,7 @@
       "description": "Desktop LLM gateway that aggregates provider quotas for Claude Code and similar tools; ships a Cloudflare Clef provider.",
       "category": "sdks",
       "language": "Rust",
-      "stars": 298,
+      "stars": 299,
       "added": "2026-10-08",
       "created": "2026-04-24",
       "pushed": "2026-12-05"
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 82002,
+      "stars": 82434,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-08"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 189481,
+      "stars": 189601,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-08"
     },
     {
       "name": "vllm-jev",
@@ -823,7 +823,7 @@
       "description": "Native vLLM serving for Jev-style decision models, with Clef support and export.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 1059,
+      "stars": 1060,
       "added": "2026-10-08",
       "created": "2026-09-24",
       "pushed": "2026-12-04"
@@ -835,7 +835,7 @@
       "description": "Turn open models into a Jev-style classifier endpoint; includes a Hugging Face server for Clef.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 663,
+      "stars": 664,
       "added": "2026-10-08",
       "created": "2026-09-18",
       "pushed": "2026-11-11"
@@ -847,10 +847,10 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4239,
+      "stars": 4244,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-08"
     },
     {
       "name": "convert",
@@ -859,7 +859,7 @@
       "description": "Scripts to convert models to GGUF, with recipes for Clef and Clef-flash.",
       "category": "selfhost",
       "language": "Shell",
-      "stars": 80,
+      "stars": 81,
       "added": "2026-10-08",
       "created": "2026-07-08",
       "pushed": "2026-12-07"
@@ -992,7 +992,7 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 766,
+      "stars": 770,
       "added": "2026-10-08",
       "created": "2026-09-17",
       "pushed": "2026-12-07"
@@ -1245,7 +1245,7 @@
       "description": "Unofficial skill for building with decision models (Jev, Clef, pplx-decider, ai_decide, Ollama): typed decisions, calibrated confidence, provider differences, and prior art sorted by implementation shape.",
       "category": "agents",
       "language": "Python",
-      "stars": 7,
+      "stars": 8,
       "added": "2026-10-07",
       "created": "2026-10-07",
       "pushed": "2026-10-10"
@@ -1368,7 +1368,7 @@
       "stars": 209,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-08"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
