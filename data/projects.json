@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "categories": [
     {
       "id": "official",
@@ -160,7 +160,7 @@
       "description": "LangChain integrations for Cloudflare. Includes decision-model support for Clef and Clef-flash on Workers AI, with a notebook and Workers example.",
       "category": "official",
       "language": "Python",
-      "stars": 46,
+      "stars": 47,
       "added": "2026-10-08",
       "created": "2025-04-07",
       "pushed": "2026-11-23",
@@ -188,7 +188,7 @@
       "stars": 170,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "yoagent",
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 82434,
+      "stars": 82792,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 189601,
+      "stars": 189735,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "vllm-jev",
@@ -823,7 +823,7 @@
       "description": "Native vLLM serving for Jev-style decision models, with Clef support and export.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 1060,
+      "stars": 1061,
       "added": "2026-10-08",
       "created": "2026-09-24",
       "pushed": "2026-12-04"
@@ -835,7 +835,7 @@
       "description": "Turn open models into a Jev-style classifier endpoint; includes a Hugging Face server for Clef.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 664,
+      "stars": 665,
       "added": "2026-10-08",
       "created": "2026-09-18",
       "pushed": "2026-11-11"
@@ -850,7 +850,7 @@
       "stars": 4244,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "convert",
@@ -862,7 +862,7 @@
       "stars": 81,
       "added": "2026-10-08",
       "created": "2026-07-08",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-09"
     },
     {
       "name": "coreai-model-zoo",
@@ -992,10 +992,10 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 770,
+      "stars": 774,
       "added": "2026-10-08",
       "created": "2026-09-17",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-09"
     },
     {
       "name": "Hacker News discussion",
@@ -1245,7 +1245,7 @@
       "description": "Unofficial skill for building with decision models (Jev, Clef, pplx-decider, ai_decide, Ollama): typed decisions, calibrated confidence, provider differences, and prior art sorted by implementation shape.",
       "category": "agents",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-10-07",
       "created": "2026-10-07",
       "pushed": "2026-10-10"
@@ -1368,7 +1368,7 @@
       "stars": 209,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
