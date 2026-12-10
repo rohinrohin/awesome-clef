@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "categories": [
     {
       "id": "official",
@@ -185,10 +185,10 @@
       "description": "Multi-provider AI SDK with a Cloudflare Clef provider for calibrated decide() calls alongside generate and stream.",
       "category": "sdks",
       "language": "TypeScript",
-      "stars": 170,
+      "stars": 171,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "yoagent",
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 82792,
+      "stars": 83159,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 189735,
+      "stars": 189857,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "vllm-jev",
@@ -835,7 +835,7 @@
       "description": "Turn open models into a Jev-style classifier endpoint; includes a Hugging Face server for Clef.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 665,
+      "stars": 666,
       "added": "2026-10-08",
       "created": "2026-09-18",
       "pushed": "2026-11-11"
@@ -847,10 +847,10 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4244,
+      "stars": 4248,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "convert",
@@ -992,7 +992,7 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 774,
+      "stars": 775,
       "added": "2026-10-08",
       "created": "2026-09-17",
       "pushed": "2026-12-09"
@@ -1064,7 +1064,7 @@
       "description": "Claude Code plugin that auto-picks the right model for each turn — micro, low, medium, or high tier — using Jev/Clef routing.",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 54,
+      "stars": 55,
       "added": "2026-10-07",
       "created": "2026-09-22",
       "pushed": "2026-12-02"
@@ -1365,10 +1365,10 @@
       "description": "Agent workbench for ongoing work with a pluggable decision subsystem; Cloudflare Clef is its first decision backend.",
       "category": "agents",
       "language": "Rust",
-      "stars": 209,
+      "stars": 207,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
