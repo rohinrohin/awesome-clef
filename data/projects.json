@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "categories": [
     {
       "id": "official",
@@ -185,10 +185,10 @@
       "description": "Multi-provider AI SDK with a Cloudflare Clef provider for calibrated decide() calls alongside generate and stream.",
       "category": "sdks",
       "language": "TypeScript",
-      "stars": 171,
+      "stars": 172,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-12"
+      "pushed": "2026-12-13"
     },
     {
       "name": "yoagent",
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 83628,
+      "stars": 83825,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-12"
+      "pushed": "2026-12-13"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 189974,
+      "stars": 190103,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-12"
+      "pushed": "2026-12-13"
     },
     {
       "name": "vllm-jev",
@@ -847,7 +847,7 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4260,
+      "stars": 4262,
       "added": "2026-10-08",
       "created": "2026-02-25",
       "pushed": "2026-12-11"
@@ -983,7 +983,7 @@
       "stars": 0,
       "added": "2026-10-08",
       "created": "2026-10-07",
-      "pushed": "2026-12-10"
+      "pushed": "2026-12-13"
     },
     {
       "name": "awesome-decision-models",
@@ -1067,7 +1067,7 @@
       "stars": 55,
       "added": "2026-10-07",
       "created": "2026-09-22",
-      "pushed": "2026-12-02"
+      "pushed": "2026-12-13"
     },
     {
       "name": "Clef Pictionary",
@@ -1368,7 +1368,7 @@
       "stars": 209,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-12"
+      "pushed": "2026-12-13"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
