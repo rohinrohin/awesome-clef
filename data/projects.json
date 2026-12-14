@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "categories": [
     {
       "id": "official",
@@ -188,7 +188,7 @@
       "stars": 172,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "yoagent",
@@ -477,7 +477,7 @@
       "stars": 0,
       "added": "2026-10-08",
       "created": "2026-10-05",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-14"
     },
     {
       "name": "clef-theft-detection",
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 83825,
+      "stars": 84025,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 190103,
+      "stars": 190172,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "vllm-jev",
@@ -847,10 +847,10 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4262,
+      "stars": 4263,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-12-11"
+      "pushed": "2026-12-14"
     },
     {
       "name": "convert",
@@ -862,7 +862,7 @@
       "stars": 84,
       "added": "2026-10-08",
       "created": "2026-07-08",
-      "pushed": "2026-12-11"
+      "pushed": "2026-12-14"
     },
     {
       "name": "coreai-model-zoo",
@@ -958,7 +958,7 @@
       "stars": 0,
       "added": "2026-10-08",
       "created": "2026-10-02",
-      "pushed": "2026-10-16"
+      "pushed": "2026-12-14"
     },
     {
       "name": "jevjam",
@@ -983,7 +983,7 @@
       "stars": 0,
       "added": "2026-10-08",
       "created": "2026-10-07",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "awesome-decision-models",
@@ -992,10 +992,10 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 778,
+      "stars": 783,
       "added": "2026-10-08",
       "created": "2026-09-17",
-      "pushed": "2026-12-11"
+      "pushed": "2026-12-14"
     },
     {
       "name": "Hacker News discussion",
@@ -1064,10 +1064,10 @@
       "description": "Claude Code plugin that auto-picks the right model for each turn — micro, low, medium, or high tier — using Jev/Clef routing.",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 55,
+      "stars": 72,
       "added": "2026-10-07",
       "created": "2026-09-22",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "Clef Pictionary",
@@ -1368,7 +1368,7 @@
       "stars": 209,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-13"
+      "pushed": "2026-12-14"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
