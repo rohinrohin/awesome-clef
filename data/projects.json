@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "official",
@@ -163,7 +163,7 @@
       "stars": 47,
       "added": "2026-10-08",
       "created": "2025-04-07",
-      "pushed": "2026-12-16",
+      "pushed": "2026-12-18",
       "order": 8
     },
     {
@@ -185,7 +185,7 @@
       "description": "Multi-provider AI SDK with a Cloudflare Clef provider for calibrated decide() calls alongside generate and stream.",
       "category": "sdks",
       "language": "TypeScript",
-      "stars": 183,
+      "stars": 184,
       "added": "2026-10-08",
       "created": "2025-05-31",
       "pushed": "2026-12-18"
@@ -751,10 +751,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 84557,
+      "stars": 84671,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-18"
+      "pushed": "2026-12-19"
     },
     {
       "name": "clef-finetune",
@@ -811,10 +811,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 190586,
+      "stars": 190689,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-18"
+      "pushed": "2026-12-19"
     },
     {
       "name": "vllm-jev",
@@ -823,7 +823,7 @@
       "description": "Native vLLM serving for Jev-style decision models, with Clef support and export.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 996,
+      "stars": 955,
       "added": "2026-10-08",
       "created": "2026-09-24",
       "pushed": "2026-12-04"
@@ -847,7 +847,7 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4271,
+      "stars": 4273,
       "added": "2026-10-08",
       "created": "2026-02-25",
       "pushed": "2026-12-18"
@@ -859,10 +859,10 @@
       "description": "Scripts to convert models to GGUF, with recipes for Clef and Clef-flash.",
       "category": "selfhost",
       "language": "Shell",
-      "stars": 85,
+      "stars": 87,
       "added": "2026-10-08",
       "created": "2026-07-08",
-      "pushed": "2026-12-18"
+      "pushed": "2026-12-19"
     },
     {
       "name": "coreai-model-zoo",
@@ -1365,10 +1365,10 @@
       "description": "Agent workbench for ongoing work with a pluggable decision subsystem; Cloudflare Clef is its first decision backend.",
       "category": "agents",
       "language": "Rust",
-      "stars": 210,
+      "stars": 211,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-18"
+      "pushed": "2026-12-19"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
