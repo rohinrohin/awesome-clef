@@ -8,7 +8,7 @@ Clef and Clef-flash are Cloudflare's open-weight decision models. They take a st
 
 Community-maintained. Not affiliated with Cloudflare. A listing means a project meets the [inclusion rules](CONTRIBUTING.md#what-gets-listed), not that it has been reviewed for quality or security; read the code before you depend on it. To add a project, open a pull request or [file an issue](https://github.com/rohinrohin/awesome-clef/issues/new?template=submit-project.yml). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-107 entries · last refreshed 2026-12-20
+106 entries · last refreshed 2026-12-21
 
 ## Contents
 
@@ -115,7 +115,6 @@ Playgrounds, games, and small experiments you can run.
 - [bot-club](https://github.com/jackdnl/bot-club) - A playful AI nightclub. Cloudflare Clef-flash decides who gets in, live.
 - [clef-airy](https://github.com/ajdunn2/clef-airy) - Mac/Win Electron app for testing Jev, System One, and similar decision APIs inc. local models like Clef with Ollama. Build requests using forms or JSON and explore structured responses. Made with NativePHP.
 - [clef-playground](https://github.com/szerintedmi/clef-playground) - Local playground for Cloudflare's Clef decision models (clef / clef-flash): edit state, images and questions; see probabilities, latency and cost.
-- [clef-playground (sw30labs)](https://github.com/sw30labs/clef-playground) - Run Cloudflare Clef locally on Apple Silicon with an MLX playground, typed decisions, and a SystemOne-compatible API.
 - [heist](https://github.com/acoyfellow/heist) ([site](https://heist.coey.dev)) - A prompt injection game: get VaultBot, Meta's Llama 3.3 70B on Workers AI, to leak a vault code while Cloudflare Clef scores your message below 0.5.
 - [ours-privacy-demo](https://github.com/jhomra21/ours-privacy-demo) - Synthetic healthcare consent regression demo with browser evidence and optional Cloudflare Clef assessments.
 
@@ -162,11 +161,11 @@ Run the open Clef weights on your own hardware.
 - [cleffa](https://github.com/zknpr/cleffa) - Native C11 + Metal inference engine for Cloudflare Clef and Clef-Flash on Apple Silicon (BF16, Jev/SystemOne API). Built after ds4.
 - [open-jevlike-infer](https://github.com/Arcobalneo/open-jevlike-infer) ([site](https://huggingface.co/Cloudflare/clef-flash)) - Production inference server for open Jev-like decision models (Jev/SystemOne /v1/systemone). Clef-Flash on vLLM: 45 ms p50, 2x throughput, verified against the reference.
 - [clef-flash-local](https://github.com/turlockmike/clef-flash-local) - Run Cloudflare's Clef-Flash decision model locally on a 16 GB GPU: FP8 + compiled, micro-batched /v1/systemone (Jev/SystemOne API) with Ollama pass-through.
+- [clef-flash-vllm-fp8](https://github.com/cryguy/clef-flash-vllm-fp8) - Cloudflare Clef-Flash on vLLM on one 24 GB GPU: a /v1/systemone server with an FP8 recipe that keeps its Decision Index score.
 - [clef-flash](https://github.com/irr/clef-flash) - Local Jev/System One server for Cloudflare/clef-flash — 9B multimodal decision model, one forward pass per request.
 - [Clef-flash GGUF](https://huggingface.co/ggml-org/Clef-Flash-GGUF) - GGUF quantizations of Clef-flash from ggml-org for llama.cpp and other local runtimes.
 - [clef-flash-api](https://github.com/iwaitu/clef-flash-api) ([site](https://hub.docker.com/r/iwaitu/clef-flash-api)) - Resident Clef Flash NVFP4 structured decision API with Docker deployment.
 - [clef-flash-snap](https://github.com/canonical/clef-flash-snap) ([site](https://snapcraft.io/clef-flash)) - Snap package for local inference with Clef-flash.
-- [clef-flash-vllm-fp8](https://github.com/cryguy/clef-flash-vllm-fp8) - Cloudflare Clef-Flash on vLLM on one 24 GB GPU: a /v1/systemone server with an FP8 recipe that keeps its Decision Index score.
 - [clef-hrx](https://github.com/zacharydenton/clef-hrx) - Local Cloudflare CLEF inference on AMD Strix Halo, written in Rust and Loom.
 - [clef-lcv](https://github.com/BlueFinLab-ai/clef-lcv) ([site](https://bluefinlab.ai)) - Self-hosted portal and API for Cloudflare's Clef decision models on a single NVIDIA GPU.
 - [rverdict](https://github.com/sepatel/rverdict) - A native Rust decision engine in the "System One" family (Jev, Strands Decider, Von, Laya, Clef).
