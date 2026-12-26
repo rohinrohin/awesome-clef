@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "official",
@@ -188,7 +188,7 @@
       "stars": 183,
       "added": "2026-10-08",
       "created": "2025-05-31",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-26"
     },
     {
       "name": "yoagent",
@@ -197,10 +197,10 @@
       "description": "Rust agent loop with a decision module and a Workers integration, including a Clef worker example.",
       "category": "sdks",
       "language": "Rust",
-      "stars": 389,
+      "stars": 390,
       "added": "2026-10-08",
       "created": "2026-02-16",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-26"
     },
     {
       "name": "cc-router",
@@ -320,7 +320,7 @@
       "stars": 12,
       "added": "2026-10-08",
       "created": "2026-06-17",
-      "pushed": "2026-12-22"
+      "pushed": "2026-12-26"
     },
     {
       "name": "judge-clef",
@@ -752,10 +752,10 @@
       "description": "Local UI and library to run and train LLMs; includes Clef model support and a Clef training benchmark script.",
       "category": "finetuning",
       "language": "Python",
-      "stars": 85161,
+      "stars": 85275,
       "added": "2026-10-08",
       "created": "2023-11-29",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-26"
     },
     {
       "name": "clef-finetune",
@@ -812,10 +812,10 @@
       "description": "Run open models locally; includes Clef model support in its runners.",
       "category": "selfhost",
       "language": "Go",
-      "stars": 191353,
+      "stars": 191456,
       "added": "2026-10-08",
       "created": "2023-06-26",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-26"
     },
     {
       "name": "vllm-jev",
@@ -824,7 +824,7 @@
       "description": "Native vLLM serving for Jev-style decision models, with Clef support and export.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 960,
+      "stars": 962,
       "added": "2026-10-08",
       "created": "2026-09-24",
       "pushed": "2026-12-25"
@@ -848,10 +848,10 @@
       "description": "OpenAI-compatible inference server for Apple Silicon built on MLX, with System One support for the Clef family.",
       "category": "selfhost",
       "language": "Python",
-      "stars": 4299,
+      "stars": 4301,
       "added": "2026-10-08",
       "created": "2026-02-25",
-      "pushed": "2026-12-24"
+      "pushed": "2026-12-26"
     },
     {
       "name": "convert",
@@ -993,7 +993,7 @@
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "lists",
       "language": "Python",
-      "stars": 801,
+      "stars": 800,
       "added": "2026-10-08",
       "created": "2026-09-17",
       "pushed": "2026-12-24"
@@ -1068,7 +1068,7 @@
       "stars": 97,
       "added": "2026-10-07",
       "created": "2026-09-22",
-      "pushed": "2026-12-22"
+      "pushed": "2026-12-26"
     },
     {
       "name": "Clef Pictionary",
@@ -1369,7 +1369,7 @@
       "stars": 213,
       "added": "2026-10-08",
       "created": "2025-12-18",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-26"
     },
     {
       "name": "clef-model-router (dwain-barnes)",
